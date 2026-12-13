@@ -7,3 +7,4 @@ Google Ai Studio
 [30 per minute | 300 per day ]
 OpenRouter
 [50 per day]
+If everyone is using the same coding agents, the same models, and converging on the same plans, using the same skill.md where does the competitive advantage come from? I think one of them is performance, and i think i can provide that, I started coding around 2024, which means AI was already out when I started. faced alot of bugs using ai, as a result, decided to learn the lower level stuff: CPU caches, system calls, memory management. and now looking at the new "meta" of coding i think i can diagnose it fairly easily, and use it to my advantage, i think hard technical skills still matter, im Muhammad Kone and id like to join the team as a swe intern
