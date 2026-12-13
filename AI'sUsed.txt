@@ -1,0 +1,9 @@
+Sorted By Percieved Quality
+Nvidia
+[too compl to setup]
+Groq
+[30 per minute| 1,000 per day]
+Google Ai Studio
+[30 per minute | 300 per day ]
+OpenRouter
+[50 per day]
