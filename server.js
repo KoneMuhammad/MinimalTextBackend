@@ -46,6 +46,9 @@ import { createServer } from 'node:http';
 * then i say if do this otherwise do this operation same pc, same continue with 
 * other code below it, 
 * same callback, just a if parser
+* 
+* so lifecycle is. create serve rlisten, then end res,end basically what does that do 
+* does it close the socket or 
  */
 
 const server = createServer((req, res) => {
