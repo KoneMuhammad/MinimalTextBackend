@@ -1,5 +1,7 @@
 Backend:
-5+ ai api’s[websocket]
+5+ ai api’s
 minmal text system prompt,
 model outputs determine which to write and read from
-front end [websocket]
+front end
+
+make some ai tool thing

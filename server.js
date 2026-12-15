@@ -10,7 +10,6 @@ const server = createServer((req, res) => {
   req.on('data', chunk => userInput += chunk)
   let groqResponse = ''
   const id = req.headers[headerUserIdentofier]
-  
   if(uniqueIDMap.has(id)){ 
     let count = uniqueIDMap.get(id)
     switch(count){
@@ -20,14 +19,17 @@ const server = createServer((req, res) => {
       req.on('end', async ()=> {
    groqResponse = await sendRequestToGroq(userInput)
    res.end(groqResponse)})
+   break
       case 2:
       count++
       uniqueIDMap.set(id, count)
          req.on('end', async ()=> {
    groqResponse = await sendRequestToGroq(userInput)
    res.end(groqResponse)})
+   break
       case 3:
-  res.end(data`${routeEm}`)
+  res.end(routeEm)
+  break
     }
     }else{
       const id = crypto.randomUUID()
@@ -37,6 +39,5 @@ const server = createServer((req, res) => {
       res.end(JSON.stringify({ id: id, reply: groqResponse }))})
   }
 
-  //only send json onthe case that there i sno id, if there is i send pure text
 });
 server.listen(3000, '127.0.0.1');
